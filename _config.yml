@@ -7,3 +7,4 @@ plugins:
   - jekyll-feed
 exclude:
   - README.md
+  - VOICE.md
